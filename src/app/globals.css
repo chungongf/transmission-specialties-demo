@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --color-navy: #0f172a;
+  --color-slate: #1e293b;
+  --color-cta: #ea580c;
+  --color-cta-hover: #c2410c;
+  --color-workshop: #f8fafc;
+  --color-charcoal: #111827;
+  --color-muted: #475569;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-bottom: 6rem;
+}
+
+body {
+  background: #f8fafc;
+  color: #111827;
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
+
+:focus-visible {
+  outline: 3px solid #ea580c;
+  outline-offset: 2px;
+}
+
+.tap-target {
+  min-height: 44px;
+  min-width: 44px;
+}
